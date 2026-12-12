@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-12-12T03:20:21.230469Z",
+  "entry_count": 24114,
+  "id": 158,
+  "public_key_fingerprint_sha256": "60c67dd0cfd97701909d671f43754e53b3f1e41b10f812244773f2044533ed55",
+  "root_hex": "225580218783cc4076e84993b220590cef6047e552652a99a4395b0e9b5d058b",
+  "schema": "vaktaren.witness.root.v1",
+  "signature_ed25519_hex": "2b08d0bb1e13c78e837b2743b066386c6cb98be4588f89ebfe569f5fe4ff9aa789eb4a5bfea1bb3a2ab03f19911c870371b832b3febe30ed3b40ba480696d10c",
+  "source_table": "migration_audit"
+}
